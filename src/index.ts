@@ -155,6 +155,8 @@ export type { BudgetedPrepareResult } from './perf-budget'
 // --- Utilities ---
 export { clearCache, setLocale } from './layout'
 export { setCacheBudget, getCacheStats } from './cache'
+export { PRETEXT_RUNTIME_CAPABILITIES, getRuntimeCapabilities } from './capabilities'
+export type { PretextRuntimeCapabilities } from './capabilities'
 
 // --- Kinsoku Shori (CJK line-break prohibitions) ---
 // Read-only sets exposing the characters forbidden at line start (closing
